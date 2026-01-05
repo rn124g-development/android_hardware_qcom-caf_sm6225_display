@@ -12,6 +12,12 @@ cc_library_shared {
         "qti_kernel_headers",
         "device_kernel_headers",
     ],
+    include_dirs: [
+        "hardware/qcom-caf/sm6225/display/gralloc",
+        "vendor/qcom/opensource/commonsys-intf/display/gralloc",
+        "vendor/qcom/opensource/commonsys-intf/display/libqdmetadata",
+        "vendor/qcom/opensource/commonsys-intf/display/include",
+    ],
     shared_libs: [
         "libqdMetaData",
         "libdl",

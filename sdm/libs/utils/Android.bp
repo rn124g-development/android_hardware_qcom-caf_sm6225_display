@@ -6,6 +6,12 @@ cc_library_shared {
         integer_overflow: true,
     },
     vendor: true,
+    
+    include_dirs: [
+        "vendor/qcom/opensource/commonsys-intf/display/include",
+        "vendor/qcom/opensource/commonsys-intf/display/libqdmetadata",
+        "vendor/qcom/opensource/commonsys-intf/display/gralloc",
+    ],
 
     header_libs: ["display_headers"],
     cflags: ["-DLOG_TAG=\"SDM\""],
